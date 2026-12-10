@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "/api";
+const API_BASE_URL = "https://devlearn-h3ao.onrender.com/api";
 
 // ==========================================
 // BACKEND CONNECTION
