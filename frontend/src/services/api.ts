@@ -318,12 +318,14 @@ export interface EnrollmentResponse {
 
 export interface MyEnrollmentsResponse {
   success: boolean;
+  message?: string;
   count: number;
   enrollments: Enrollment[];
 }
 
 export interface EnrollmentStatusResponse {
   success: boolean;
+  message?: string;
   isEnrolled: boolean;
   enrollment: Enrollment | null;
 }
@@ -441,6 +443,7 @@ export interface Lesson {
 
 export interface LessonsResponse {
   success: boolean;
+  message?: string;
   count: number;
   lessons: Lesson[];
 }

@@ -70,7 +70,7 @@ function CertificateDetails() {
         margin: 8,
         filename: `DevLearn-Certificate-${certificate.certificate_number}.pdf`,
         image: {
-          type: "jpeg",
+          type: "jpeg" as const,
           quality: 0.98,
         },
         html2canvas: {
@@ -81,7 +81,7 @@ function CertificateDetails() {
         jsPDF: {
           unit: "mm",
           format: "a4",
-          orientation: "landscape",
+          orientation: "landscape" as const,
         },
       };
 

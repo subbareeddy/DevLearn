@@ -62,7 +62,7 @@ function Dashboard() {
 
         const enrolledCourses = enrollmentResult.enrollments;
 
-        setUser(profileResult.user);
+        setUser(profileResult.user ?? null);
         setEnrollments(enrolledCourses);
 
         const progressResults = await Promise.all(
